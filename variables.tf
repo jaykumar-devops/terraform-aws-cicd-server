@@ -19,3 +19,13 @@ variable "public_key_path" {
   type        = string
   default     = "~/.ssh/id_ed25519_cicd_server.pub"
 }
+variable "instance_type" {
+  description = "EC2 instance size"
+  type        = string
+  default     = "t3.micro"
+}
+variable "backup_bucket_name" {
+  description = "Globally unique name of the S3 bucket for database backups"
+  type        = string
+  default     = "jay-tf-db-backups-48213"
+}
