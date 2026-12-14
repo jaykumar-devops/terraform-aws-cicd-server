@@ -1,6 +1,7 @@
 # --- S3 bucket for backups ---
 resource "aws_s3_bucket" "backups" {
-  bucket = var.backup_bucket_name
+  bucket        = var.backup_bucket_name
+  force_destroy = true
 }
 
 resource "aws_s3_bucket_public_access_block" "backups" {
