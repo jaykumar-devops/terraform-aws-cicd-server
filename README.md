@@ -21,3 +21,5 @@ so the server can upload backups without access keys.
 
 ## What I learned
 (write 3 or 4 sentences in your own words)
+the word "God" is very power full all the creation is done is very very special and for each and specific reason the creator , 
+    
